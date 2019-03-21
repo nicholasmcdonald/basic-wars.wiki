@@ -1,0 +1,9 @@
+**Overlays** are the graphical depictions of [[map]] areas that are of interest to the player given the current selection state. Overlays are used in conjunction with [[NavMaps]] to illustrate and enforce the legal actions available to the player and improve usability.
+
+There are several overlays:
+* **Selection overlay**: Active when nothing has been selected. It allows full navigation of the map and has no display style. (_Is this necessary?_)
+* **Movement overlay**: Active when a unit has been selected for movement. It appears as a transparent-blue grid covering any tiles the unit has access to this round. While active, navigating the cursor around the movable area draws an arrow plotting the path the unit will follow. The arrow and scrolling will stop at the boundaries of this overlay, but the cursor can exit the shaded grid.
+* **Action overlay**: Active when a unit's action (eg unload) has been selected for execution. This overlay has no colour, but limits the cursor navigation to legally selectable tiles.
+* **Threat overlay**: Active when the player queries a unit's threatened range. Appears as a red grid that covers the map but sits below any threatened targets. This overlay does not limit the cursor.
+* **Attack overlay**: Active when a unit's attack action has been selected. It places red tiles beneath any targets which may be attacked and limits cursor navigation to those tiles.
+* **Visibility overlay**: Active when _fog of war_ is enabled. Appears as a transparent-grey grid covering tiles outside of visible range, and hiding any units within the fog. (_This creates problems for using a strictly layer-based approach to overlays/units_).
