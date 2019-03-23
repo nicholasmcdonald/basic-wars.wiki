@@ -6,4 +6,3 @@ There are several overlays:
 * **Action overlay**: Active when a unit's action (eg unload) has been selected for execution. This overlay has no colour, but limits the cursor navigation to legally selectable tiles.
 * **Threat overlay**: Active when the player queries a unit's threatened range. Appears as a red grid that covers the map but sits below any threatened targets. This overlay does not limit the cursor.
 * **Attack overlay**: Active when a unit's attack action has been selected. It places red tiles beneath any targets which may be attacked and limits cursor navigation to those tiles.
-* **Visibility overlay**: Active when _fog of war_ is enabled. Appears as a transparent-grey grid covering tiles outside of visible range, and hiding any units within the fog. (_This creates problems for using a strictly layer-based approach to overlays/units_).
