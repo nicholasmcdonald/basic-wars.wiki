@@ -1,1 +1,1 @@
-**NavMaps** are data structures that hold a grid of [[map]] coordinates that can be highlighted by the [[cursor]]. Because the accessible tiles of the grid may be non-contiguous, the NavMap class is also responsible for providing a means of reconciling user input with this grid.
+**NavMaps** are data structures that hold a grid of [[map]] coordinates that can be highlighted by the [[cursor]].  NavMaps are also the basis for drawing overlays.
